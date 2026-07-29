@@ -1,0 +1,31 @@
+{
+  "name": "wirelessml Apps",
+  "subtitle": "AltStore PAL 配布検証用ソース",
+  "description": "自作アプリのAltStore PAL配布検証用ソースです。",
+  "iconURL": "https://REPLACE_ME.example/source-icon.png",
+  "website": "https://github.com/REPLACE_ME",
+  "apps": [
+    {
+      "name": "防災チェック",
+      "bundleIdentifier": "com.wirelessml.bosaicheck",
+      "marketplaceID": "REPLACE_ME_APP_STORE_CONNECT_APPLE_ID",
+      "developerName": "REPLACE_ME_DEVELOPER_NAME",
+      "subtitle": "非常持ち出し品チェックリスト",
+      "localizedDescription": "非常持ち出し品を5分類21項目でチェックできる、完全オフライン・登録不要の防災チェックリストです。AltStore PAL配布工程の検証用ビルド。",
+      "iconURL": "https://REPLACE_ME.example/icon1024.png",
+      "tintColor": "#1B8A5A",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-07-29",
+          "localizedDescription": "初回リリース（配布工程検証ビルド）",
+          "downloadURL": "https://REPLACE_ME.example/BosaiCheck.adp",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
